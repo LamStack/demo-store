@@ -10,7 +10,7 @@ const path = require('path');
 const { store, categories, products } = require('./src/data/catalog');
 const content = require('./src/data/content');
 
-const SITE_URL = (process.env.SITE_URL || 'https://lamstack.github.io/demo-store').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://lamstack.github.io/demo-store').replace(/\/$/, '').replace(/^(https?:\/\/[^/]+)/, (m) => m.toLowerCase());
 const BASE = process.env.BASE_PATH ?? '/demo-store/';
 const OUT = path.join(__dirname, 'dist');
 const SRC = path.join(__dirname, 'src');
