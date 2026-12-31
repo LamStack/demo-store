@@ -1,0 +1,11 @@
+{
+  "name": "demo-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Harbor & Pine: a full-featured, SEO-ready static demo store for testing embeddable widgets.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "BASE_PATH=/ SITE_URL=http://localhost:8080 node build.js && python3 -m http.server 8080 -d dist"
+  },
+  "license": "MIT"
+}
